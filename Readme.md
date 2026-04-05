@@ -28,7 +28,6 @@ WHO COVID-19 global dataset including:
 
 ## Files
 - `covid_dashboard.pbix`: Power BI source file
-- `covid_dashboard.pdf`: exported dashboard
 - `screenshots/`: example views
 
 ## Notes
